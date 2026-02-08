@@ -1,0 +1,23 @@
+{
+  "extractedFields": {
+    "policyNumber": "POL123456",
+    "policyholderName": "Rahul Sharma",
+    "policyEffectiveDates": "01-01-2025 to 31-12-2025",
+    "incidentDate": "05-02-2026",
+    "incidentTime": "14:30",
+    "incidentLocation": "Bangalore, Karnataka",
+    "incidentDescription": "Rear-end collision at traffic signal",
+    "claimant": "Rahul Sharma",
+    "thirdParties": "Not Specified",
+    "contactDetails": "Mobile and Email available",
+    "assetType": "Automobile",
+    "assetId": "KA01AB1234",
+    "estimatedDamage": 18000,
+    "claimType": "Automobile Loss",
+    "attachments": "Photographs",
+    "initialEstimate": 18000
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "All mandatory fields are present and the estimated damage is below 25,000, making the claim eligible for fast-track processing."
+}

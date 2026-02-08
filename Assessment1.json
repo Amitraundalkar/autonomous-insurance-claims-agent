@@ -1,0 +1,27 @@
+{
+  "extractedFields": {
+    "policyNumber": null,
+    "policyholderName": null,
+    "policyEffectiveDates": null,
+    "incidentDate": null,
+    "incidentTime": null,
+    "incidentLocation": "Street / City / State / ZIP fields present",
+    "incidentDescription": null,
+    "assetType": "Automobile",
+    "assetId": "VIN / Plate Number field present",
+    "estimatedDamage": null,
+    "claimType": "Automobile Loss",
+    "attachments": "ACORD 101 Additional Remarks (optional)",
+    "initialEstimate": null
+  },
+  "missingFields": [
+    "Policy Number",
+    "Policyholder Name",
+    "Policy Effective Dates",
+    "Incident Date",
+    "Incident Time",
+    "Incident Description",
+    "Estimated Damage",
+    "Initial Estimate"
+  ]
+}
